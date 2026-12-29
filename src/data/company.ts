@@ -133,7 +133,7 @@ export const PRACTICE_PILLARS = [
 ];
 
 export const VALUE_PILLARS = [
-  { title: 'Security First Approach', badge: 'ISO-27001 Certified' },
+  { title: 'Security First Approach', badge: 'Security Checks' },
   { title: 'Enterprise Architecture', badge: 'Sub-500ms Speeds' },
   { title: 'AI Powered Automations', badge: 'Custom AI Engines' },
   { title: 'Highly Scalable Systems', badge: '99.9% Uptime SLA' },

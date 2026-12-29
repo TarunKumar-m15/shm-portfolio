@@ -4,7 +4,6 @@ import {
   CONTACT_INFO,
   LEADERSHIP_HIGHLIGHT,
   TEAM_MEMBERS,
-  CLIENT_GROUPS,
   INDUSTRIES_SERVED,
   CAMPUS_AND_EVENTS,
   WORKFLOW_STAGES,
@@ -13,11 +12,11 @@ import {
 } from './company';
 import { ENTERPRISE_PRODUCTS, AI_CCTV_PRODUCTS, OFFERING_VALUE_PROPS } from './products';
 import { ALL_27_SERVICES, PRACTICE_AREAS, COVERAGE_AREAS } from './services';
-import { TECH_STACK_DOMAINS, OEM_PARTNER_BRANDS } from './technologies';
+import { TECH_STACK_DOMAINS } from './technologies';
 
 // From the official website (shmtechnologies.com), which is not in this repo's data files.
 const OFFICIAL_SITE_FACTS = {
-  stats: '60+ enterprise clients, 5+ years of delivery, 100% custom solutions, all work done in-house.',
+  stats: 'SHM started in 2026. Our people have more than 5 years of experience. Custom solutions, all work done in-house.',
   internships:
     'SHM offers hands-on internships for students: practical projects and learning from industry-focused development teams. Students apply through the website ("Apply for Internship").',
   industrySolutions: [
@@ -36,7 +35,7 @@ const OFFICIAL_SITE_FACTS = {
     'Typical project duration: a standard business web application takes about 4 to 8 weeks; complex cloud databases, custom ERP tools or AI platforms take about 8 to 16 weeks. Every project is scoped and delivered in staged sprints. Exact timelines are confirmed in the proposal.',
     'Pricing model: project-based pricing, or a monthly dedicated engineering support agreement, depending on scope. Each proposal breaks down server fees, support hours and setup timeline. No fixed prices are published.',
     'Support: SLAs with 24/7 server monitoring, cloud optimisation, continuous database backups and secure updates (99.9% uptime target).',
-    'Security practice: protection against injection and XSS, input sanitisation, strict CSP headers, secured REST APIs; databases audited against ISO 27001 and GDPR practices.',
+    'Security practice: protection against injection and XSS, input sanitisation, strict CSP headers, secured REST APIs.',
     'Cloud: load-balanced systems on AWS and GCP with Docker and auto-scaling, Cloudflare CDN.',
   ],
 };
@@ -132,14 +131,11 @@ export function buildFactSheet(): string {
 
   add('TECHNOLOGY STACK:');
   for (const d of TECH_STACK_DOMAINS) add(`- ${d.title}: ${d.technologies.join(', ')}`);
-  add(`OEM / brand partners: ${OEM_PARTNER_BRANDS.join(', ')}.`);
   add();
 
   add(`INDUSTRIES SERVED: ${INDUSTRIES_SERVED.map((i) => `${i.name} (${i.tag})`).join(', ')}.`);
   add('Industry solutions:');
   for (const s of OFFICIAL_SITE_FACTS.industrySolutions) add(`- ${s}`);
-  add('SELECTED CLIENTS:');
-  for (const g of CLIENT_GROUPS) add(`- ${g.industry}: ${g.clients.join(', ')}`);
   add();
 
   add(`PROJECT PROCESS: ${WORKFLOW_STAGES.map((w) => `${w.title} (${w.detail})`).join(' > ')}.`);

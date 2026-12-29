@@ -9,8 +9,8 @@ import { Reveal } from './ScrollTheme';
 
 const COUNTERS = [
   { target: 100, suffix: '%', label: 'Custom & in-house' },
-  { target: 5, suffix: '+', label: 'Years of delivery' },
-  { target: 60, suffix: '+', label: 'Enterprise clients' },
+  { target: 5, suffix: '+', label: 'Years of experience in our team' },
+  { target: 24, suffix: ' h', label: 'Reply time' },
 ];
 
 export function WeAreShmSection() {

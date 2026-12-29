@@ -4,7 +4,6 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { CAMPUS_AND_EVENTS } from '../data/company';
 import { EVENT_PHOTOS } from '../data/media';
 import { Reveal } from './ScrollTheme';
-import { ClientSectorStack } from './ClientSectorStack';
 
 // Illustrated tiles stand in for event photography.
 const TILE_STYLES: Record<string, { bg: string; fg: string; glyph: string }> = {
@@ -84,7 +83,7 @@ export function WhatsNewAndClientsSection() {
           })}
         </ul>
 
-        {/* Clients */}
+        {/* Our people */}
         <div className="mx-auto mt-32 max-w-[1440px] px-5 sm:px-10 xl:px-[74px]">
           <motion.h2
             initial={{ opacity: 0, y: 40 }}
@@ -93,11 +92,9 @@ export function WhatsNewAndClientsSection() {
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
             className="max-w-[1220px] text-[clamp(38px,5vw,76px)] font-medium leading-[1.02] tracking-[-0.035em] text-[#1c3232]"
           >
-            For 5+ years we&apos;ve been working with amazing <span className="text-[#0f7d70]">clients</span> to build
-            secure, intelligent software and infrastructure.
+            With more than 5 years of experience, our <span className="text-[#0f7d70]">people</span> build secure,
+            intelligent software and infrastructure.
           </motion.h2>
-
-          <ClientSectorStack />
         </div>
       </div>
     </section>

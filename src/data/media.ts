@@ -120,26 +120,6 @@ export const INDUSTRY_IMAGES: Record<string, string> = {
   Startups: pexelsPhoto(10725897, 800), // code on a dark screen
 };
 
-/** Client logo files on shmtechnologies.com, in marquee order. */
-export const CLIENT_LOGOS = [
-  ['Taj Hotels', 'taj-hotels'],
-  ['HSBC', 'hsbc'],
-  ['Hyatt', 'hyatt'],
-  ['SBI', 'sbi'],
-  ['Flipkart', 'flipkart'],
-  ['Courtyard by Marriott', 'courtyard'],
-  ['SAIL', 'sail'],
-  ['Swiggy', 'swiggy'],
-  ['Kotak', 'kotak'],
-  ['Novotel', 'novotel'],
-  ['Lenskart', 'lenskart'],
-  ['Delhivery', 'delhivery'],
-  ['Four Points by Sheraton', 'four-points-by-sheraton'],
-  ['Reliance Fresh', 'reliance-fresh'],
-  ['IndusInd Bank', 'indusind-bank'],
-  ['Lifestyle', 'lifestyle'],
-].map(([name, file]) => ({ name, src: `${SITE}/assets/clients/${file}.webp` }));
-
 /**
  * Logo file on shmtechnologies.com for each CLIENT_GROUPS name. Clients without a published logo are
  * left out and counted as "+N more" in the sector grid.

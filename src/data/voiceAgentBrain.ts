@@ -133,7 +133,7 @@ function capabilityReply(t: string): AgentReply | null {
 
 // Industry solutions listed on shmtechnologies.com.
 const INDUSTRY_SOLUTIONS: [string[], string][] = [
-  [['hotel', 'resort', 'hospitality', 'booking software', 'booking system', 'room booking'], 'For hotels we build property management software, online booking and remote network setup, and we work with hotels like Novotel, Hyatt Regency and Taj.'],
+  [['hotel', 'resort', 'hospitality', 'booking software', 'booking system', 'room booking'], 'For hotels we build property management software, online booking and remote network setup.'],
   [['real estate', 'property portal', 'builder', 'apartment'], 'For real estate we build property portals, contract-signing dashboards and automated lead processing.'],
   [['bank', 'banking', 'finance company', 'nbfc', 'fintech'], 'For banks and finance companies we build banking applications with transaction logs and end-to-end payment encryption, plus bank-grade cybersecurity.'],
   [['manufactur', 'factory erp', 'supply chain'], 'For manufacturing we build ERP for supply chains, material tracking and automated invoices.'],
@@ -289,7 +289,8 @@ const INTENTS: Intent[] = [
   {
     words: ['client', 'customers', 'worked with', 'portfolio', 'references', 'experience'],
     reply: () => ({
-      text: 'We have delivered for hotels like Courtyard by Marriott and Hyatt Regency, industries like SAIL and Adani Wilmar, banks like HDFC Bank and SBI, and companies like Flipkart and Swiggy, across more than 50 clients.',
+      text: 'We build software, AI CCTV and IT systems for schools, hospitals, hotels, factories, shops and offices. Our people have more than 5 years of experience. Shall I ask our team to call you?',
+      speech: 'We build software, A I C C T V and I T systems for schools, hospitals, hotels, factories, shops and offices. Our people have more than 5 years of experience. Shall I ask our team to call you?',
     }),
   },
   {
@@ -318,8 +319,8 @@ const INTENTS: Intent[] = [
   {
     words: ['cyber', 'security', 'vapt', 'penetration', 'pentest', 'hacking', 'hacked', 'vulnerability', 'firewall', 'iso'],
     reply: () => ({
-      text: 'We do cybersecurity assessments, VAPT, hardening and monitoring for applications, networks and camera systems, following OWASP and ISO 27001 practices. Shall I get a security engineer to call you?',
-      speech: 'We do cybersecurity assessments, V A P T, hardening and monitoring for applications, networks and camera systems, following OWASP and I S O 27001 practices. Shall I get a security engineer to call you?',
+      text: 'We do cybersecurity assessments, VAPT, hardening and monitoring for applications, networks and camera systems, following OWASP practices. Shall I get a security engineer to call you?',
+      speech: 'We do cybersecurity assessments, V A P T, hardening and monitoring for applications, networks and camera systems, following OWASP practices. Shall I get a security engineer to call you?',
     }),
   },
   {
